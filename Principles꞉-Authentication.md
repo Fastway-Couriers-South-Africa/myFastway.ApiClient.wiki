@@ -18,6 +18,7 @@ country| scope |
 :----- |:------|
 Australia | fw-fl2-api-au
 New Zealand | ac-api-nz
+South Africa | ????
 
 ## Recommended practice for authentication 
 

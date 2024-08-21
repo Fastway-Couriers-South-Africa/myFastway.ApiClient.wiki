@@ -2,8 +2,8 @@
 
 Country | Endpoint  | Verb | Paging | Description
 :------:|:-------- |--------|:------:|:-----------
-ZA 1 | https://identity.myfastway.co.za/connect/token | POST|| returns bearer token
-ZA 2 | https://identity.fastway.org/connect/token | POST|| returns bearer token
+ZA | https://identity.myfastway.co.za/connect/token | POST|| returns bearer token
+
 
 
 To obtain a token, you will require a client_Id, secret and scope to authenticate

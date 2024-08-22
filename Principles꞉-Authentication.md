@@ -16,9 +16,7 @@ To obtain a token, you will require a client_Id, secret and scope to authenticat
 
 country| scope | 
 :----- |:------|
-Australia | fw-fl2-api-au
-New Zealand | ac-api-nz
-South Africa | ????
+South Africa | ac-api-za
 
 ## Recommended practice for authentication 
 
